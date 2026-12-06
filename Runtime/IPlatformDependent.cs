@@ -1,4 +1,4 @@
-﻿namespace SatorImaging.AppWindowUtility
+namespace SatorImaging.AppWindowUtility
 {
     public interface IPlatformDependent
     {
